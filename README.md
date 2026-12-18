@@ -1,4 +1,4 @@
-QuickSort Algorithm – Java
+QuickSort Algorithm in Java
 
 A simple implementation of the QuickSort sorting algorithm in Java. This project demonstrates the fundamentals of sorting algorithms, recursion, array manipulation, and the divide and-conquer approach.
 
